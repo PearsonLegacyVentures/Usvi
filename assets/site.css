@@ -42,3 +42,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:800;letter-spacing:-.06em;line-hei
 .booking-price-panel p{margin:8px 0;color:#305b4e}
 .booking-price-panel .booking-price-amount{font-size:clamp(18px,3vw,24px);font-weight:800;color:#154e43}
 .booking-price-panel small{font-size:12px;line-height:1.65;color:#4c6d60}
+
+/* Accessible pricing notices and mobile article reading order */
+.prose .notice strong{color:#16493f}
+@media(max-width:840px){.body-layout .sidebar{order:2}}
